@@ -1,7 +1,11 @@
 
 #
 **Groupe :** 
-
+Morelus Olivier 
+Louis Kervens 
+Mirbel Elica 
+Gervais Christie 
+Belamour Kerla 
 # Gestion Hôpital
 
 Application web de gestion hospitalière (patients, médecins, consultations, prescriptions, utilisateurs) développée avec **React** (Vite) et **Node.js / Express / MySQL**.
